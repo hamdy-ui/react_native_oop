@@ -1,0 +1,21 @@
+{
+  "name": "ts-oop-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "typecheck": "tsc --noEmit",
+  "task1": "tsx src/task1-library/index.ts",
+  "task2": "tsx src/task2-bank/index.ts",
+  "task3": "tsx src/task3-payroll/index.ts"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
